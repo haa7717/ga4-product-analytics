@@ -1,0 +1,6 @@
+channel,acquired_users,purchasers_30d,purchase_conversion_30d_pct,valid_purchasers_30d,repeat_purchasers_30d,repeat_purchase_rate_30d_pct,valid_transactions_30d,revenue_available_events_30d,revenue_missing_events_30d,revenue_missing_pct,observed_revenue_30d,observed_revenue_per_acquired_user_30d
+Google Organic,59875,955,1.59,863,88,10.2,1042,1196,39,3.16,82370.0,1.38
+Obfuscated / Other,52118,798,1.53,700,84,12.0,827,985,29,2.86,65822.0,1.26
+Direct,40532,609,1.5,539,62,11.5,636,744,42,5.34,49477.0,1.22
+Google CPC,9403,156,1.66,134,14,10.45,153,190,6,3.06,15384.0,1.64
+Referral,8485,116,1.37,103,10,9.71,120,141,4,2.76,11651.0,1.37
