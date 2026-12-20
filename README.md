@@ -1,5 +1,8 @@
 # GA4 Product Analytics: Funnel, Cohort Retention, and Acquisition Analysis
 
+> **Latest report (Dec 2026):** [PDF, Korean](reports/GA4_Conversion_Report_KR_202612.pdf)  
+> The code and results below are unchanged. The report adds further analysis of the same results.
+
 A product analytics project using the public Google Merchandise Store GA4 BigQuery sample dataset.
 
 The project analyzes three core questions:
